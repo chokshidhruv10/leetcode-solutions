@@ -79,6 +79,7 @@ For every problem, I try to understand:
 | [0202-happy-number](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/0263-ugly-number) |
+| [0292-nim-game](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [1103-distribute-candies-to-people](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/1103-distribute-candies-to-people) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -115,6 +116,7 @@ For every problem, I try to understand:
 ## Brainteaser
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [2396-strictly-palindromic-number](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/2396-strictly-palindromic-number) |
 ## Database
@@ -146,4 +148,20 @@ For every problem, I try to understand:
 |  |
 | ------- |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/3789-minimum-cost-to-acquire-required-items) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
