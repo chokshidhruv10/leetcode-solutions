@@ -81,6 +81,7 @@ For every problem, I try to understand:
 | [0263-ugly-number](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [1103-distribute-candies-to-people](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/1103-distribute-candies-to-people) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/1401-circle-and-rectangle-overlapping) |
@@ -144,6 +145,7 @@ For every problem, I try to understand:
 |  |
 | ------- |
 | [0190-reverse-bits](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/0190-reverse-bits) |
+| [0672-bulb-switcher-ii](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 ## Greedy
 |  |
 | ------- |
@@ -164,4 +166,12 @@ For every problem, I try to understand:
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/0292-nim-game) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
