@@ -83,6 +83,7 @@ For every problem, I try to understand:
 | [0319-bulb-switcher](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [1103-distribute-candies-to-people](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/1103-distribute-candies-to-people) |
+| [1227-airplane-seat-assignment-probability](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/1227-airplane-seat-assignment-probability) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/1523-count-odd-numbers-in-an-interval-range) |
@@ -119,6 +120,7 @@ For every problem, I try to understand:
 | ------- |
 | [0292-nim-game](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/0319-bulb-switcher) |
+| [1227-airplane-seat-assignment-probability](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/1227-airplane-seat-assignment-probability) |
 | [2396-strictly-palindromic-number](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/2396-strictly-palindromic-number) |
 ## Database
 |  |
@@ -174,4 +176,12 @@ For every problem, I try to understand:
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
+## Dynamic Programming
+|  |
+| ------- |
+| [1227-airplane-seat-assignment-probability](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/1227-airplane-seat-assignment-probability) |
+## Probability and Statistics
+|  |
+| ------- |
+| [1227-airplane-seat-assignment-probability](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/1227-airplane-seat-assignment-probability) |
 <!---LeetCode Topics End-->
