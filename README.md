@@ -184,4 +184,8 @@ For every problem, I try to understand:
 |  |
 | ------- |
 | [1227-airplane-seat-assignment-probability](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/1227-airplane-seat-assignment-probability) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/chokshidhruv10/leetcode-solutions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
